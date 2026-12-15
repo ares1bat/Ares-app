@@ -2,6 +2,8 @@ name: Linting
 
 on:
   pull_request:
+  push:
+    branches: [main]
 
 jobs:
   analyse:
@@ -16,6 +18,9 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
 
       - name: Ensure gradlew is runnable
         run: chmod +x ./gradlew
