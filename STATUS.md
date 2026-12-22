@@ -47,7 +47,7 @@
 ## Контакти
 
 - 📞 +380 99 064 15 65 (WhatsApp)
-- ✉️ ares.1bat@gmail.com
+- ✉️ info@1mb160ombr.army
 - 📨 Telegram: [@Ares160ombr](https://t.me/Ares160ombr)
 - ☎️ Гаряча лінія МОУ: **1512**
 - 📍 Рекрутинг (Польща): Люблін, ul. Spokojna 2 — [legion.army.gov.ua](https://legion.army.gov.ua/)
