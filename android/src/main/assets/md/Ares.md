@@ -7,7 +7,7 @@
 ### Куди звернутися (усі канали офіційні)
 
 - **Гаряча лінія МОУ: [1512](tel:1512)** — лінія Міноборони щодо повернення з СЗЧ (цілодобово). Інформаційна лінія МОУ: [1519](tel:1519).
-- **Анонімна заявка через месенджер:** WhatsApp [ +380 99 064 15 65 ](https://wa.me/380990641565) або лист на [ares.1bat@gmail.com](mailto:ares.1bat@gmail.com) — мінімум даних, анонімно.
+- **Анонімна заявка через месенджер:** WhatsApp [ +380 99 064 15 65 ](https://wa.me/380990641565) або лист на [info@1mb160ombr.army](mailto:info@1mb160ombr.army) — мінімум даних, анонімно.
 - Сайт проєкту: [ares1bat.github.io/ares-160-ombr](https://ares1bat.github.io/ares-160-ombr/)
 - Сторінка про повернення з СЗЧ: [ares1bat.github.io/ares-160-ombr/szch.html](https://ares1bat.github.io/ares-160-ombr/szch.html)
 - Telegram-канал проєкту: [@Ares160ombr](https://t.me/Ares160ombr)
